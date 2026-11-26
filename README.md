@@ -2,13 +2,15 @@
 
 **Explore the unseen.** An AI trip planner for Kerala: upload a photo of a waterfall or viewpoint, or just type its name, and get a full-day plan with a map, weather, nearby places and a chat helper.
 
-![Home Page](backend/docs/home.png)
-![Map View](backend/docs/map.png)
-![Itinerary Planner](backend/docs/itinerary.png)
-![Recommendations](backend/docs/recommendations.png)
-![AI Assistant](backend/docs/ai-assistant.png)
+![Home Page](docs/home.png)
 
-## Why this project?
+![Map View](docs/map.png)
+
+![Itinerary Planner](docs/itinerary.png)
+
+![Recommendations](docs/recommendations.png)
+
+![AI Assistant](docs/ai-assistant.png)
 
 ## Why this project?
 
